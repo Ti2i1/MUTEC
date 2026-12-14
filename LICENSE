@@ -124,8 +124,8 @@ their designs nor does it imply any involvement by CERN in their development.
 
 3 Copying, Modifying and Conveying Covered Source
 
-  3.1 You may copy and Convey verbatim copies of Covered Source, in any
-      medium, provided You retain all Notices.
+  3.1 You may copy and Convey verbatim copies of Covered Source, in any medium,
+      provided You retain all Notices.
 
   3.2 You may modify Covered Source, other than Notices, provided that You
       irrevocably undertake to make that modified Covered Source available
@@ -162,13 +162,13 @@ their designs nor does it imply any involvement by CERN in their development.
 4 Making and Conveying Products
 
   4.1 You may Make Products, and/or Convey them, provided that You either
-      provide each recipient with a copy of the Complete Source or ensure that
-      each recipient is notified of the Source Location of the Complete
+      provide each recipient with a copy of the Complete Source or ensure
+      that each recipient is notified of the Source Location of the Complete
       Source. That Complete Source includes Covered Source and You must
       accordingly satisfy Your obligations set out in subsection 3.3. If
-      specified in a Notice, the Product must visibly and securely display the
-      Source Location on it or its packaging or documentation in the manner
-      specified in that Notice.
+      specified in a Notice, the Product must visibly and securely display
+      the Source Location on it or its packaging or documentation in the
+      manner specified in that Notice.
 
   4.2 Where You Convey a Product which incorporates External Material, the
       Complete Source for that Product which You are required to provide under
@@ -198,10 +198,10 @@ made by You pursuant to subsection 3.2.
       quality, non-infringement of third party rights, and fitness for a
       particular purpose or use are disclaimed in respect of any Source or
       Product to the maximum extent permitted by law. The Licensor makes no
-      representation that any Source or Product does not or will not infringe
-      any patent, copyright, trade secret or other proprietary right. The
-      entire risk as to the use, quality, and performance of any Source or
-      Product shall be with You and not the Licensor. This disclaimer of
+      representation that any Source or Product does not or will not
+      infringe any patent, copyright, trade secret or other proprietary right.
+      The entire risk as to the use, quality, and performance of any Source
+      or Product shall be with You and not the Licensor. This disclaimer of
       warranty is an essential part of this Licence and a condition for the
       grant of any rights granted under this Licence.
 
@@ -211,8 +211,8 @@ made by You pursuant to subsection 3.2.
       of any character including, without limitation, procurement of
       substitute goods or services, loss of use, data or profits, or business
       interruption, however caused and on any theory of contract, warranty,
-      tort (including negligence), product liability or otherwise, arising in
-      any way in relation to the Covered Source, modified Covered Source
+      tort (including negligence), product liability or otherwise, arising
+      in any way in relation to the Covered Source, modified Covered Source
       and/or the Making or Conveyance of a Product, even if advised of the
       possibility of such damages, and You shall hold the Licensor(s) free and
       harmless from any liability, costs, damages, fees and expenses,

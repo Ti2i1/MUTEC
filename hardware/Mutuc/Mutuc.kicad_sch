@@ -1,0 +1,785 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "df2bda59-b8dc-4873-afce-91212cea8c97")
+	(paper "A4")
+	(title_block
+		(title "Mini USB to UART & RS-232 Bridge")
+		(date "2026-12-06")
+		(rev "V1")
+		(company "Nyra")
+	)
+	(lib_symbols)
+	(polyline
+		(pts
+			(xy 72.51 62.7) (xy 74.51 64.3) (xy 72.51 65.9)
+		)
+		(stroke
+			(width 0.25)
+			(type solid)
+			(color 0 155 180 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "048f6234-31a5-41f0-aa2d-9b9be7a95346")
+	)
+	(polyline
+		(pts
+			(xy 217.51 62.7) (xy 219.51 64.3) (xy 217.51 65.9)
+		)
+		(stroke
+			(width 0.25)
+			(type solid)
+			(color 0 155 180 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "08b1e557-5e07-49a0-8321-33abc409c6ad")
+	)
+	(rectangle
+		(start 74.51 81.3)
+		(end 134.51 95.3)
+		(stroke
+			(width 0.25)
+			(type solid)
+			(color 132 0 132 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "11dcac0b-206a-4ddb-9697-da4cc009f914")
+	)
+	(polyline
+		(pts
+			(xy 134.51 88.3) (xy 176.51 88.3) (xy 176.51 75.3)
+		)
+		(stroke
+			(width 0.25)
+			(type solid)
+			(color 0 155 180 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "13c91202-286b-4faa-8c9a-e69fa040d64c")
+	)
+	(polyline
+		(pts
+			(xy 136.51 62.7) (xy 134.51 64.3) (xy 136.51 65.9)
+		)
+		(stroke
+			(width 0.25)
+			(type solid)
+			(color 0 155 180 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "54a572ce-6e33-47bc-8a55-26aad4fa2da4")
+	)
+	(polyline
+		(pts
+			(xy 58.51 62.7) (xy 56.51 64.3) (xy 58.51 65.9)
+		)
+		(stroke
+			(width 0.25)
+			(type solid)
+			(color 0 155 180 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "55a5da5b-13de-4808-bec4-7dd5ab90e424")
+	)
+	(polyline
+		(pts
+			(xy 37.51 75.3) (xy 37.51 88.3) (xy 74.51 88.3)
+		)
+		(stroke
+			(width 0.25)
+			(type solid)
+			(color 0 155 180 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "6c9a42da-badd-4bb5-8c70-cd0ff8a29806")
+	)
+	(rectangle
+		(start 16.51 53.3)
+		(end 56.51 75.3)
+		(stroke
+			(width 0.25)
+			(type solid)
+			(color 132 0 132 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "9d89075a-c209-4f5b-b7ad-769b468c57aa")
+	)
+	(rectangle
+		(start 74.51 53.3)
+		(end 134.51 75.3)
+		(stroke
+			(width 0.25)
+			(type solid)
+			(color 132 0 132 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "b80ba831-cdbc-45bc-8bc1-c2bcf04e3ed7")
+	)
+	(polyline
+		(pts
+			(xy 150.51 62.7) (xy 152.51 64.3) (xy 150.51 65.9)
+		)
+		(stroke
+			(width 0.25)
+			(type solid)
+			(color 0 155 180 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "c5230c05-fbf5-4eb7-9fc5-17b34e9c2215")
+	)
+	(polyline
+		(pts
+			(xy 203.51 62.7) (xy 201.51 64.3) (xy 203.51 65.9)
+		)
+		(stroke
+			(width 0.25)
+			(type solid)
+			(color 0 155 180 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "e0d0332a-1d93-4a1b-9c50-62101ec8e0b0")
+	)
+	(rectangle
+		(start 152.51 53.3)
+		(end 201.51 75.3)
+		(stroke
+			(width 0.25)
+			(type solid)
+			(color 132 0 132 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "e2c40ead-fd09-46c1-80fa-728ead3720d0")
+	)
+	(rectangle
+		(start 219.51 53.3)
+		(end 277.51 75.3)
+		(stroke
+			(width 0.25)
+			(type solid)
+			(color 132 0 132 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "f837cf84-e71a-43aa-a1d4-a83e0b919582")
+	)
+	(text "40 MHz external clock  /  SWD debug"
+		(exclude_from_sim no)
+		(at 16.51 178.3 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+				(color 135 135 135 1)
+			)
+			(justify left)
+		)
+		(uuid "01a63307-65b9-40cf-81f3-203fb84c8a7a")
+	)
+	(text "STM32C071K8T6"
+		(exclude_from_sim no)
+		(at 20.51 123.3 0)
+		(effects
+			(font
+				(size 1.65 1.65)
+				(bold yes)
+				(color 132 0 132 1)
+			)
+			(justify left)
+		)
+		(uuid "023507f2-884d-4103-a27c-7fd6ac701575")
+	)
+	(text "COM1"
+		(exclude_from_sim no)
+		(at 222.51 60.3 0)
+		(effects
+			(font
+				(size 1.8 1.8)
+				(bold yes)
+				(color 132 0 132 1)
+			)
+			(justify left)
+		)
+		(uuid "07393839-6c28-4bae-be2a-4d584ebac3e5")
+	)
+	(text "NYRA  /  EMBEDDED HARDWARE"
+		(exclude_from_sim no)
+		(at 16.51 194.3 0)
+		(effects
+			(font
+				(size 1.4 1.4)
+				(bold yes)
+				(color 132 0 132 1)
+			)
+			(justify left)
+		)
+		(uuid "115f92d3-a2c1-4213-b062-d2a3f48ff97b")
+	)
+	(text "3.3 V"
+		(exclude_from_sim no)
+		(at 143.51 92.3 0)
+		(effects
+			(font
+				(size 1.4 1.4)
+				(color 0 155 180 1)
+			)
+			(justify left)
+		)
+		(uuid "15d0646d-0469-4a32-94dd-9462ac5ba0a4")
+	)
+	(text "SYSTEM OVERVIEW     /     01"
+		(exclude_from_sim no)
+		(at 16.51 35.3 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+				(color 135 135 135 1)
+			)
+			(justify left)
+		)
+		(uuid "20e61e81-3a78-4e0b-921f-36b66f058422")
+	)
+	(text "Clock / Reset / SWD"
+		(exclude_from_sim no)
+		(at 20.51 131.3 0)
+		(effects
+			(font
+				(size 1.65 1.65)
+				(color 135 135 135 1)
+			)
+			(justify left)
+		)
+		(uuid "282173c2-45da-4be6-8d64-d206bd64117a")
+	)
+	(text "DCE / 2 x 5 header"
+		(exclude_from_sim no)
+		(at 222.51 68.3 0)
+		(effects
+			(font
+				(size 1.4 1.4)
+				(color 135 135 135 1)
+			)
+			(justify left)
+		)
+		(uuid "369069a3-8d7d-4d8b-b89d-d20e3c3943e2")
+	)
+	(text "ME6211 / 3.3 V LDO"
+		(exclude_from_sim no)
+		(at 77.51 88.3 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+				(color 132 0 132 1)
+			)
+			(justify left)
+		)
+		(uuid "52831a4f-bf6f-464c-b5ab-43e84ef7b84b")
+	)
+	(text "GPIO / I2C / LEDs"
+		(exclude_from_sim no)
+		(at 20.51 139.3 0)
+		(effects
+			(font
+				(size 1.65 1.65)
+				(color 135 135 135 1)
+			)
+			(justify left)
+		)
+		(uuid "55fab6c8-02d4-4dc4-a6cf-f762242ca19b")
+	)
+	(text "USB-C"
+		(exclude_from_sim no)
+		(at 19.51 60.3 0)
+		(effects
+			(font
+				(size 1.8 1.8)
+				(bold yes)
+				(color 132 0 132 1)
+			)
+			(justify left)
+		)
+		(uuid "5745a6de-ecb6-488e-bfcd-e486d53d6e16")
+	)
+	(text "SP3238E transceiver"
+		(exclude_from_sim no)
+		(at 198.51 131.3 0)
+		(effects
+			(font
+				(size 1.65 1.65)
+				(color 135 135 135 1)
+			)
+			(justify left)
+		)
+		(uuid "57844acf-5e2f-4ad1-b4cc-e9760ebd878e")
+	)
+	(text "USB Type-C / ESD"
+		(exclude_from_sim no)
+		(at 198.51 123.3 0)
+		(effects
+			(font
+				(size 1.65 1.65)
+				(bold yes)
+				(color 132 0 132 1)
+			)
+			(justify left)
+		)
+		(uuid "755502fe-5e25-47fc-a7b8-5574401f25ac")
+	)
+	(text "5 V VBUS"
+		(exclude_from_sim no)
+		(at 17.51 82.3 0)
+		(effects
+			(font
+				(size 1.4 1.4)
+				(color 0 155 180 1)
+			)
+			(justify left)
+		)
+		(uuid "7a492fea-0c8b-4b21-ac8c-7e88057524d9")
+	)
+	(text "ME6211A33PG-N"
+		(exclude_from_sim no)
+		(at 109.51 123.3 0)
+		(effects
+			(font
+				(size 1.65 1.65)
+				(bold yes)
+				(color 132 0 132 1)
+			)
+			(justify left)
+		)
+		(uuid "879a0440-5356-472d-aed9-b42ab8ee905e")
+	)
+	(text "01  /  SIGNAL FLOW"
+		(exclude_from_sim no)
+		(at 16.51 46.3 0)
+		(effects
+			(font
+				(size 2 2)
+				(bold yes)
+				(color 255 219 0 1)
+			)
+			(justify left)
+		)
+		(uuid "8cab6d1a-a92d-48b5-b4d9-2fd3747d7110")
+	)
+	(text "SP3238E"
+		(exclude_from_sim no)
+		(at 155.51 60.3 0)
+		(effects
+			(font
+				(size 1.8 1.8)
+				(bold yes)
+				(color 132 0 132 1)
+			)
+			(justify left)
+		)
+		(uuid "962bf794-e3c1-410c-bdf8-835aba2bc940")
+	)
+	(text "COM1 signals named from host DTE perspective."
+		(exclude_from_sim no)
+		(at 16.51 185.3 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+				(color 135 135 135 1)
+			)
+			(justify left)
+		)
+		(uuid "9ef11ab9-ad7c-436e-a187-d06c78f65e7a")
+	)
+	(text "USB bus powered  /  3.3 V logic"
+		(exclude_from_sim no)
+		(at 16.51 171.3 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+				(color 135 135 135 1)
+			)
+			(justify left)
+		)
+		(uuid "a7bd1e9f-e78a-4cc3-90a2-0235e85a38b9")
+	)
+	(text "USB 2.0 FS"
+		(exclude_from_sim no)
+		(at 19.51 68.3 0)
+		(effects
+			(font
+				(size 1.4 1.4)
+				(color 135 135 135 1)
+			)
+			(justify left)
+		)
+		(uuid "a9f1bb95-2a06-4232-8381-6910be04a274")
+	)
+	(text "RS-232 transceiver"
+		(exclude_from_sim no)
+		(at 155.51 68.3 0)
+		(effects
+			(font
+				(size 1.4 1.4)
+				(color 135 135 135 1)
+			)
+			(justify left)
+		)
+		(uuid "ad3ea463-df0f-4d46-aaed-a674549b02be")
+	)
+	(text "USB / USART / GPIO"
+		(exclude_from_sim no)
+		(at 77.51 68.3 0)
+		(effects
+			(font
+				(size 1.4 1.4)
+				(color 135 135 135 1)
+			)
+			(justify left)
+		)
+		(uuid "afb9a6ad-3036-4aa8-bc78-86c205fac88c")
+	)
+	(text "STM32C071K8T6"
+		(exclude_from_sim no)
+		(at 77.51 60.3 0)
+		(effects
+			(font
+				(size 1.8 1.8)
+				(bold yes)
+				(color 132 0 132 1)
+			)
+			(justify left)
+		)
+		(uuid "b34107a3-b765-47e0-aa7e-3fc52e0a6f25")
+	)
+	(text "02  /  SCHEMATIC DIRECTORY"
+		(exclude_from_sim no)
+		(at 16.51 104.3 0)
+		(effects
+			(font
+				(size 2 2)
+				(bold yes)
+				(color 255 219 0 1)
+			)
+			(justify left)
+		)
+		(uuid "b497abc9-43c7-4410-925b-feea35276275")
+	)
+	(text "HARDWARE / REV 1.0"
+		(exclude_from_sim no)
+		(at 222.51 18.3 0)
+		(effects
+			(font
+				(size 1.8 1.8)
+				(color 255 219 0 1)
+			)
+			(justify left)
+		)
+		(uuid "bbf482e4-44d1-4778-b991-cd5028019eba")
+	)
+	(text "COM1 / DCE interface"
+		(exclude_from_sim no)
+		(at 198.51 139.3 0)
+		(effects
+			(font
+				(size 1.65 1.65)
+				(color 135 135 135 1)
+			)
+			(justify left)
+		)
+		(uuid "c7eaad76-21dc-4519-8109-c9359ecfffbf")
+	)
+	(text "5 V to 3.3 V regulation"
+		(exclude_from_sim no)
+		(at 109.51 131.3 0)
+		(effects
+			(font
+				(size 1.65 1.65)
+				(color 135 135 135 1)
+			)
+			(justify left)
+		)
+		(uuid "d44792e7-b65c-40fd-9998-576375f7c3ae")
+	)
+	(text "Power rails / Test points"
+		(exclude_from_sim no)
+		(at 109.51 139.3 0)
+		(effects
+			(font
+				(size 1.65 1.65)
+				(color 135 135 135 1)
+			)
+			(justify left)
+		)
+		(uuid "d547d4ec-c00c-4724-8e63-8dc69914da5f")
+	)
+	(text "USB-to-Serial / RS-232 Bridge"
+		(exclude_from_sim no)
+		(at 16.51 28.3 0)
+		(effects
+			(font
+				(size 3.2 3.2)
+				(color 132 0 132 1)
+			)
+			(justify left)
+		)
+		(uuid "d920d131-7fec-48df-9e3a-9a22283eebca")
+	)
+	(text "03  /  HARDWARE NOTES"
+		(exclude_from_sim no)
+		(at 16.51 164.3 0)
+		(effects
+			(font
+				(size 1.8 1.8)
+				(bold yes)
+				(color 255 219 0 1)
+			)
+			(justify left)
+		)
+		(uuid "daab4329-d0d1-49fc-9f65-42ba3f8c99cf")
+	)
+	(text "N Y R A"
+		(exclude_from_sim no)
+		(at 16.51 18.3 0)
+		(effects
+			(font
+				(size 6 6)
+				(bold yes)
+				(color 132 0 132 1)
+			)
+			(justify left)
+		)
+		(uuid "f83dbee0-29bc-41f4-8794-c3255ed52c59")
+	)
+	(polyline
+		(pts
+			(xy 134.51 64.3) (xy 152.51 64.3)
+		)
+		(stroke
+			(width 0.25)
+			(type solid)
+			(color 0 155 180 1)
+		)
+		(uuid "053f41bc-6a29-479a-a370-6d0e43726475")
+	)
+	(polyline
+		(pts
+			(xy 16.51 157.3) (xy 277.51 157.3)
+		)
+		(stroke
+			(width 0.4)
+			(type solid)
+			(color 132 0 132 1)
+		)
+		(uuid "219d9df9-4a30-4bac-b7b8-4feae5ca8926")
+	)
+	(polyline
+		(pts
+			(xy 16.51 39.3) (xy 277.51 39.3)
+		)
+		(stroke
+			(width 0.5)
+			(type solid)
+			(color 132 0 132 1)
+		)
+		(uuid "b6429fed-57ad-4c0f-a1db-b8766a4bb4ac")
+	)
+	(polyline
+		(pts
+			(xy 104.51 81.3) (xy 104.51 75.3)
+		)
+		(stroke
+			(width 0.25)
+			(type solid)
+			(color 0 155 180 1)
+		)
+		(uuid "cf9b4b0d-5d9a-4df0-80f2-749a725af17f")
+	)
+	(polyline
+		(pts
+			(xy 56.51 64.3) (xy 74.51 64.3)
+		)
+		(stroke
+			(width 0.25)
+			(type solid)
+			(color 0 155 180 1)
+		)
+		(uuid "db489506-b503-44dc-8792-79e6fa5c48d2")
+	)
+	(polyline
+		(pts
+			(xy 201.51 64.3) (xy 219.51 64.3)
+		)
+		(stroke
+			(width 0.25)
+			(type solid)
+			(color 0 155 180 1)
+		)
+		(uuid "e789440c-d7fa-42a5-a5a7-996079fda1e8")
+	)
+	(sheet
+		(at 105.41 114.3)
+		(size 82.55 35.56)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "1da39395-f44b-4e3f-9a86-739c201afc90")
+		(property "Sheetname" "POWER"
+			(at 105.41 113.5884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "POWER.kicad_sch"
+			(at 105.41 150.4446 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Mutuc"
+				(path "/df2bda59-b8dc-4873-afce-91212cea8c97"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 16.51 114.3)
+		(size 82.55 35.56)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "93b47993-0968-4fed-951d-c394493d159c")
+		(property "Sheetname" "MCU"
+			(at 16.51 113.5884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "MCU.kicad_sch"
+			(at 16.51 150.4446 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Mutuc"
+				(path "/df2bda59-b8dc-4873-afce-91212cea8c97"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 194.31 114.3)
+		(size 82.55 35.56)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "fd4a541b-5a72-4e8e-849c-488991ca8ae4")
+		(property "Sheetname" "PERIPHERALS"
+			(at 194.31 113.5884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "PERIPHERALS.kicad_sch"
+			(at 194.31 150.4446 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Mutuc"
+				(path "/df2bda59-b8dc-4873-afce-91212cea8c97"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)

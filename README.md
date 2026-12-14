@@ -17,13 +17,17 @@ A compact, STM32-based serial interface for motherboard COM headers, embedded sy
 
 </div>
 
+![MUTEC prototype front view](docs/images/pcb-front.webp)
+
+*Original development rendering; the PCB still carries the earlier NYRA / MUTUC artwork.*
+
 ## Overview
 
 MUTEC is a dedicated serial interface board built around the STM32C071 and an RS-232 line transceiver. It is intended to make motherboard serial ports and embedded hardware easier to access from a modern USB-C host, while leaving room for custom firmware and additional GPIO-based experiments.
 
 Rather than relying on a fixed-function USB-to-UART bridge, the board uses a programmable microcontroller. The design includes a standard serial-control signal set, accessible expansion headers, a dedicated SWD header and test points for bench bring-up.
 
-> **Development status:** The PCB and schematic exist, but hardware bring-up, firmware and manufacturing validation are still pending. This is not a tested or production-ready device. The native KiCad project retains its original working name, `Mutuc`. This initial public repository contains the project overview and interface reference; editable hardware sources will be added after the component-library provenance review. Board images will be added when their distribution status is confirmed.
+> **Development status:** The PCB and schematic exist, but hardware bring-up, firmware and manufacturing validation are still pending. This is not a tested or production-ready device. Component-library provenance and redistribution permissions have not all been independently verified; see [library audit](docs/library-audit.md). The native KiCad project retains its original working name, `Mutuc`.
 
 ## Hardware
 
@@ -35,7 +39,6 @@ flowchart LR
     PHY <-->|RS-232| COM[2×5 COM header · DCE]
     USB -->|VBUS| LDO[3.3 V regulator]
     LDO --> MCU
-    LDO --> PHY
     MCU --- GPIO[GPIO / I²C expansion]
     MCU --- SWD[SWD / BOOT0]
 ```
@@ -59,13 +62,24 @@ The main serial connector is a 2×5, 2.54 mm female header with DCE signal assig
 
 See the [connector reference](docs/interfaces.md) for pin numbering as recorded in the current PCB netlist. RS-232 pins use a different electrical interface from the MCU's logic-level GPIO.
 
+## Board views
+
+| Rear | Layout |
+|:--:|:--:|
+| ![Rear](docs/images/pcb-back.webp) | ![Layout](docs/images/pcb-layout.webp) |
+
+[Top copper](docs/images/top-copper.webp) · [Bottom copper](docs/images/bottom-copper.webp) · [All-layer view](docs/images/all-layer-view.webp) · [Schematic overview](docs/images/schematic-overview.webp) · [MCU schematic](docs/images/mcu-schematic.webp)
+
+[Archived power schematic screenshot](docs/images/power-schematic-old.webp) (older revision; the native POWER sheet is authoritative).
+
 ## Development
 
 The project is being developed with KiCad 10. The next milestone is a first working prototype, including USB enumeration, bidirectional serial communication and verification of the control signals.
 
 - [x] MCU, power and peripherals schematic sheets
 - [x] Initial four-layer PCB layout
-- [ ] Verify custom symbols, footprints and external asset permissions
+- [x] Inventory custom libraries and compare embedded pin/pad definitions
+- [ ] Resolve remaining library / image redistribution permissions and mechanical checks
 - [ ] Finalize board artwork and silkscreen
 - [ ] Complete ERC, DRC and manufacturing review
 - [ ] Fabricate and assemble the first prototype
@@ -75,12 +89,15 @@ The project is being developed with KiCad 10. The next milestone is a first work
 ### Repository layout
 
 ```text
-docs/             Interface reference
+hardware/
+  Mutuc/          Native KiCad project and hierarchical schematics
+  libraries/      Project-specific symbols and footprints
+docs/             Interface reference and development notes
 LICENSE           CERN Open Hardware Licence v2 – Weakly Reciprocal
-LICENSE-SCOPE.md  Scope of the licence and third-party materials
+LICENSE-SCOPE.md  Scope of the hardware licence and third-party assets
 ```
 
-The native KiCad project, firmware, artwork and fabrication outputs are not included in this initial public snapshot.
+Open `hardware/Mutuc/Mutuc.kicad_pro` in KiCad 10 with its standard libraries installed. The project-specific library tables use relative paths. No firmware or production Gerbers are included in this development snapshot.
 
 ## Contributing
 
@@ -88,7 +105,9 @@ Design feedback, schematic and layout reviews, firmware ideas and bring-up notes
 
 ## License
 
-Original project documentation in this repository is released under the **CERN Open Hardware Licence Version 2 – Weakly Reciprocal (CERN-OHL-W-2.0)**. See [LICENSE](LICENSE) and [LICENSE-SCOPE.md](LICENSE-SCOPE.md).
+Original project-authored hardware design and documentation are released under the **CERN Open Hardware Licence Version 2 – Weakly Reciprocal (CERN-OHL-W-2.0)**. See [LICENSE](LICENSE) and [LICENSE-SCOPE.md](LICENSE-SCOPE.md).
+
+**Development snapshot:** see [library audit](docs/library-audit.md) for unresolved library provenance and verification items. This is not a manufacturing sign-off. The renders show the earlier NYRA / MUTUC artwork; some depicted component models have unverified provenance.
 
 Third-party material remains subject to its own terms. MUTEC is an independent project and is not affiliated with or endorsed by the component manufacturers.
 

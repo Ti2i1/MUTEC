@@ -2,8 +2,8 @@
 
 SPDX-License-Identifier: CERN-OHL-W-2.0
 
-Original project documentation in this repository is made available under CERN-OHL-W-2.0. See `LICENSE` for the complete terms. The original hardware source is intended to be released under the same licence after provenance review.
+The licence for MUTEC's original hardware design and original design documentation is CERN-OHL-W-2.0. The complete licence text is in `LICENSE`; its wording was checked against the licence used in Feldgeist Buddy V2.
 
-No third-party ECAD models, component datasheets, commissioned artwork or firmware are included in this initial public snapshot. Third-party trademarks remain subject to their own terms.
+This licence does not grant rights in third-party ECAD models, component datasheets, manufacturer trademarks, fonts or commissioned artwork. Standard KiCad library content remains under its applicable upstream terms. Independently authored project-specific libraries may be released under CERN-OHL-W-2.0 when their provenance is confirmed. An exclusion from this licence is not, by itself, permission to redistribute third-party content.
 
-The public starter contains original project documentation only; the working name MUTEC is not a claim of trademark ownership. Third-party model content and renders are not included.
+This development snapshot contains custom library files and embedded definitions whose provenance is not fully established; their inclusion does not establish redistribution permission. See `docs/release-check.md`. Optional external STEP models have been omitted. Commissioned artwork is not included.
