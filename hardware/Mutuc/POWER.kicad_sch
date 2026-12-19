@@ -326,7 +326,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://www.lcsc.com/product-detail/C236673.html"
+			(property "Datasheet" "https://www.lcsc.com/de/product-detail/C236673.html?s_z=n_q_ME6211A33PG-N&spm=wm.fly.bg.0.xh&lcsc_vid=R1RYVldSFgdeBlAAR1JXUlYCQ1YKV1JQQlddX1BXQwMxVlNfQVdYUlRSTlReVTsOAxUeFF5JWBYZEEoKFBINSQcJGk4KAksWBQ4KEgcSWgULEwUPG04tVV1WRldfUUoOAwwC"
 				(at 0.254 -17.018 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -337,7 +337,7 @@
 					)
 				)
 			)
-			(property "Description" "500 mA-class fixed 3.3 V LDO, ME6211A series (internally enabled), SOT-89-3"
+			(property "Description" "500mA low dropout linear regulator, shutdown pin, 6.5V max input voltage, 3.3V fixed positive output, SOT-89-3"
 				(at 1.778 -15.24 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1195,7 +1195,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/product-detail/C236673.html"
+		(property "Datasheet" "https://www.lcsc.com/de/product-detail/C236673.html?s_z=n_q_ME6211A33PG-N&spm=wm.fly.bg.0.xh&lcsc_vid=R1RYVldSFgdeBlAAR1JXUlYCQ1YKV1JQQlddX1BXQwMxVlNfQVdYUlRSTlReVTsOAxUeFF5JWBYZEEoKFBINSQcJGk4KAksWBQ4KEgcSWgULEwUPG04tVV1WRldfUUoOAwwC"
 			(at 40.894 53.848 0)
 			(hide yes)
 			(show_name no)
@@ -1206,7 +1206,7 @@
 				)
 			)
 		)
-		(property "Description" "500 mA-class fixed 3.3 V LDO, ME6211A series (internally enabled), SOT-89-3"
+		(property "Description" "500mA low dropout linear regulator, shutdown pin, 6.5V max input voltage, 3.3V fixed positive output, SOT-89-3"
 			(at 42.418 52.07 0)
 			(hide yes)
 			(show_name no)

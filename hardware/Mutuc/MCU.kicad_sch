@@ -53,7 +53,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://components.omron.com/eu-en/datasheet_pdf/A113-E1.pdf"
+			(property "Datasheet" "https://www.lcsc.com/datasheet/C271750.pdf?spm=wm.sxq.inf.ggs&lcsc_vid=R1RYVldSFgdeBlAAR1JXUlYCQ1YKV1JQQlddX1BXQwMxVlNfQVdZUldWQFZYUjsOAxUeFF5JWBYZEEoKFBINSQcJGk4KAksFFhULAAsUDk5YUlVIHxUDCw%3D%3D"
 				(at 0 5.08 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2382,7 +2382,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://www.lcsc.com/product-detail/C2901616.html"
+			(property "Datasheet" "https://www.lcsc.com/datasheet/C271750.pdf?spm=wm.sxq.inf.ggs&lcsc_vid=R1RYVldSFgdeBlAAR1JXUlYCQ1YKV1JQQlddX1BXQwMxVlNfQVdZUldWQFZYUjsOAxUeFF5JWBYZEEoKFBINSQcJGk4KAksFFhULAAsUDk5YUlVIHxUDCw%3D%3D"
 				(at 7.62 11.43 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -6070,7 +6070,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/product-detail/C2901616.html"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C271750.pdf?spm=wm.sxq.inf.ggs&lcsc_vid=R1RYVldSFgdeBlAAR1JXUlYCQ1YKV1JQQlddX1BXQwMxVlNfQVdZUldWQFZYUjsOAxUeFF5JWBYZEEoKFBINSQcJGk4KAksFFhULAAsUDk5YUlVIHxUDCw%3D%3D"
 			(at 105.41 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -6403,7 +6403,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://components.omron.com/eu-en/datasheet_pdf/A113-E1.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C271750.pdf?spm=wm.sxq.inf.ggs&lcsc_vid=R1RYVldSFgdeBlAAR1JXUlYCQ1YKV1JQQlddX1BXQwMxVlNfQVdZUldWQFZYUjsOAxUeFF5JWBYZEEoKFBINSQcJGk4KAksFFhULAAsUDk5YUlVIHxUDCw%3D%3D"
 			(at 245.11 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -6489,7 +6489,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://components.omron.com/eu-en/datasheet_pdf/A113-E1.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C271750.pdf?spm=wm.sxq.inf.ggs&lcsc_vid=R1RYVldSFgdeBlAAR1JXUlYCQ1YKV1JQQlddX1BXQwMxVlNfQVdZUldWQFZYUjsOAxUeFF5JWBYZEEoKFBINSQcJGk4KAksFFhULAAsUDk5YUlVIHxUDCw%3D%3D"
 			(at 35.56 43.18 0)
 			(hide yes)
 			(show_name no)
