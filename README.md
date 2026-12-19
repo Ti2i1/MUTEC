@@ -10,16 +10,20 @@ A compact, STM32-based serial interface for motherboard COM headers, embedded sy
 
 ![Hardware](https://img.shields.io/badge/hardware-STM32C071-263c53?style=flat-square)
 ![KiCad](https://img.shields.io/badge/KiCad-10-314cb0?style=flat-square)
-![Status](https://img.shields.io/badge/status-prototype%20in%20development-df9b36?style=flat-square)
+![Status](https://img.shields.io/badge/status-ordering%20first%20prototype-df9b36?style=flat-square)
 ![License](https://img.shields.io/badge/license-CERN--OHL--W--2.0-35765b?style=flat-square)
 
-[Overview](#overview) · [Hardware](#hardware) · [Interfaces](#interfaces) · [Development](#development) · [License](#license)
+[Overview](#overview) · [Hardware](#hardware) · [Interfaces](#interfaces) · [Board views](#board-views) · [Development](#development) · [License](#license)
 
 </div>
 
 ![MUTEC prototype front view](docs/images/pcb-front.webp)
 
-*Original development rendering; the PCB still carries the earlier NYRA / MUTUC artwork.*
+*Front view from an earlier development snapshot.*
+
+![MUTEC Rev 1.0 rear PCB with final silkscreen artwork](docs/images/pcb_back.png)
+
+*Rev 1.0 rear view — current KiCad preview with the completed silkscreen artwork.*
 
 ## Overview
 
@@ -27,7 +31,7 @@ MUTEC is a dedicated serial interface board built around the STM32C071 and an RS
 
 Rather than relying on a fixed-function USB-to-UART bridge, the board uses a programmable microcontroller. The design includes a standard serial-control signal set, accessible expansion headers, a dedicated SWD header and test points for bench bring-up.
 
-> **Development status:** The PCB and schematic exist, but hardware bring-up, firmware and manufacturing validation are still pending. This is not a tested or production-ready device. Component-library provenance and redistribution permissions have not all been independently verified; see [library audit](docs/library-audit.md). The native KiCad project retains its original working name, `Mutuc`.
+> **Current stage: Ordering / procurement (Rev 1.0).** The PCB layout and rear artwork are complete for the first prototype, and fabrication outputs are available. The next step is ordering the PCBs and components. Manufacturing review, assembly, firmware and hardware bring-up remain pending; this is not yet a tested or production-ready device. Component-library provenance and redistribution permissions have not all been independently verified; see [library audit](docs/library-audit.md). The native KiCad project retains its original working name, `Mutuc`.
 
 ## Hardware
 
@@ -64,9 +68,9 @@ See the [connector reference](docs/interfaces.md) for pin numbering as recorded 
 
 ## Board views
 
-| Rear | Layout |
-|:--:|:--:|
-| ![Rear](docs/images/pcb-back.webp) | ![Layout](docs/images/pcb-layout.webp) |
+[Full-resolution rear view (Rev 1.0)](docs/images/pcb_back.png) · [Front view (earlier rendering)](docs/images/pcb-front.webp)
+
+![PCB layout (development screenshot)](docs/images/pcb-layout.webp)
 
 [Top copper](docs/images/top-copper.webp) · [Bottom copper](docs/images/bottom-copper.webp) · [All-layer view](docs/images/all-layer-view.webp) · [Schematic overview](docs/images/schematic-overview.webp) · [MCU schematic](docs/images/mcu-schematic.webp)
 
@@ -74,30 +78,33 @@ See the [connector reference](docs/interfaces.md) for pin numbering as recorded 
 
 ## Development
 
-The project is being developed with KiCad 10. The next milestone is a first working prototype, including USB enumeration, bidirectional serial communication and verification of the control signals.
+The project is being developed with KiCad 10 and has entered the first-prototype ordering stage. The next milestone after procurement and assembly is a first working prototype, including USB enumeration, bidirectional serial communication and verification of the control signals.
 
 - [x] MCU, power and peripherals schematic sheets
 - [x] Initial four-layer PCB layout
 - [x] Inventory custom libraries and compare embedded pin/pad definitions
 - [ ] Resolve remaining library / image redistribution permissions and mechanical checks
-- [ ] Finalize board artwork and silkscreen
-- [ ] Complete ERC, DRC and manufacturing review
-- [ ] Fabricate and assemble the first prototype
+- [x] Finalize Rev 1.0 rear artwork and silkscreen
+- [x] Generate prototype fabrication and assembly outputs
+- [ ] Complete ERC, DRC and manufacturing review before placing the order
+- [ ] **Order Rev 1.0 PCBs and components (current stage)**
+- [ ] Receive and assemble the first prototype
 - [ ] Implement and test USB-to-RS-232 firmware
-- [ ] Document electrical tests and release fabrication files
+- [ ] Document electrical tests and release validated fabrication files
 
 ### Repository layout
 
 ```text
 hardware/
   Mutuc/          Native KiCad project and hierarchical schematics
+    production/   Prototype fabrication and assembly outputs
   libraries/      Project-specific symbols and footprints
 docs/             Interface reference and development notes
 LICENSE           CERN Open Hardware Licence v2 – Weakly Reciprocal
 LICENSE-SCOPE.md  Scope of the hardware licence and third-party assets
 ```
 
-Open `hardware/Mutuc/Mutuc.kicad_pro` in KiCad 10 with its standard libraries installed. The project-specific library tables use relative paths. No firmware or production Gerbers are included in this development snapshot.
+Open `hardware/Mutuc/Mutuc.kicad_pro` in KiCad 10 with its standard libraries installed. The project-specific library tables use relative paths. The [prototype fabrication archive, BOM, placement data and IPC netlist](hardware/Mutuc/production/) are included for ordering preparation. These outputs are not a manufacturing sign-off; verify them against the final design and fabricator requirements before placing an order. Firmware is not yet included.
 
 ## Contributing
 
@@ -107,7 +114,7 @@ Design feedback, schematic and layout reviews, firmware ideas and bring-up notes
 
 Original project-authored hardware design and documentation are released under the **CERN Open Hardware Licence Version 2 – Weakly Reciprocal (CERN-OHL-W-2.0)**. See [LICENSE](LICENSE) and [LICENSE-SCOPE.md](LICENSE-SCOPE.md).
 
-**Development snapshot:** see [library audit](docs/library-audit.md) for unresolved library provenance and verification items. This is not a manufacturing sign-off. The renders show the earlier NYRA / MUTUC artwork; some depicted component models have unverified provenance.
+**Development snapshot:** see [library audit](docs/library-audit.md) for unresolved library provenance and verification items. This is not a manufacturing sign-off. The front and some other development renders are from earlier snapshots; the Rev 1.0 rear image shows the current KiCad silkscreen. Some depicted component models have unverified provenance.
 
 Third-party material remains subject to its own terms. MUTEC is an independent project and is not affiliated with or endorsed by the component manufacturers.
 
